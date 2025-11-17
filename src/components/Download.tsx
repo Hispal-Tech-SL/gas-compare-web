@@ -100,24 +100,6 @@ const Download = () => {
               </div>
             </div>
           </div>
-
-          {/* Additional info */}
-          <div className="mt-16 pt-12 border-t border-white/20">
-            <div className="grid md:grid-cols-3 gap-8 text-center text-white">
-              <div>
-                <div className="text-3xl font-bold mb-2">v1.8.0</div>
-                <div className="text-primary-100">Última versión</div>
-              </div>
-              <div>
-                <div className="text-3xl font-bold mb-2">4.5★</div>
-                <div className="text-primary-100">Valoración media</div>
-              </div>
-              <div>
-                <div className="text-3xl font-bold mb-2">&lt;10MB</div>
-                <div className="text-primary-100">Tamaño de descarga</div>
-              </div>
-            </div>
-          </div>
         </div>
       </div>
     </section>
