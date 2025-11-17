@@ -24,7 +24,7 @@ const Hero = () => {
         <div className={`transition-all duration-1000 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}>
           {/* App Logo */}
           <div className="mb-8 flex justify-center">
-            <div className="w-28 h-28 bg-white rounded-3xl shadow-2xl flex items-center justify-center p-3 hover:scale-105 transition-transform duration-300">
+            <div className="w-32 h-32 rounded-3xl shadow-2xl overflow-hidden hover:scale-105 transition-transform duration-300">
               <img src="/icon-192.png" alt="GasCompare Logo" className="w-full h-full object-contain" />
             </div>
           </div>
