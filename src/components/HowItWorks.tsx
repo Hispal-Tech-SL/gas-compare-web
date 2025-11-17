@@ -94,7 +94,7 @@ const HowItWorks = () => {
           <div className="grid md:grid-cols-3 gap-8 text-center">
             <div>
               <div className="text-4xl font-bold text-primary-600 mb-2">100%</div>
-              <div className="text-gray-700 font-medium">Gratis y sin anuncios intrusivos</div>
+              <div className="text-gray-700 font-medium">Gratis</div>
             </div>
             <div>
               <div className="text-4xl font-bold text-primary-600 mb-2">+11.000</div>

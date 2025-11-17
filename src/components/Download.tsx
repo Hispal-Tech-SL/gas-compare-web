@@ -4,7 +4,7 @@ const Download = () => {
   const playStoreUrl = 'https://play.google.com/store/apps/details?id=com.gasfinder.app'
 
   return (
-    <section id="download" className="py-20 bg-gradient-to-br from-primary-600 via-primary-700 to-primary-800 relative overflow-hidden">
+    <section id="download" className="py-32 md:py-40 bg-gradient-to-br from-primary-600 via-primary-700 to-primary-800 relative overflow-hidden">
       {/* Background decoration */}
       <div className="absolute inset-0 opacity-10">
         <div className="absolute top-0 left-0 w-96 h-96 bg-white rounded-full filter blur-3xl"></div>
@@ -93,11 +93,6 @@ const Download = () => {
                 </div>
               </div>
 
-              <div className="mt-6 text-center">
-                <p className="text-primary-100 text-sm">
-                  Compatible con Android 7.0 o superior
-                </p>
-              </div>
             </div>
           </div>
         </div>
