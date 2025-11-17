@@ -74,7 +74,7 @@ const Footer = () => {
         <div className="pt-8 border-t border-gray-800">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <p className="text-sm text-gray-400">
-              © {currentYear} GasCompare. Todos los derechos reservados.
+              © {currentYear} Hispal Tech SL. Todos los derechos reservados.
             </p>
             <div className="flex items-center gap-6">
               <a
