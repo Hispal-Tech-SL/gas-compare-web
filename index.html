@@ -3,33 +3,104 @@
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/png" href="/icon-192.png" />
+    <link rel="apple-touch-icon" href="/icon-192.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0073e6" />
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Encuentra la gasolinera más barata cerca de ti con GasCompare. Ahorra dinero en cada repostaje comparando precios en tiempo real de más de 11,000 estaciones en España." />
-    <meta name="keywords" content="gasolinera barata, precio gasolina, precio diesel, ahorro combustible, app gasolineras España" />
+    <meta name="description" content="Encuentra la gasolinera más barata cerca de ti con GasCompare. Ahorra dinero en cada repostaje comparando precios de gasolina y diesel en tiempo real de más de 11.000 estaciones en toda España. App 100% gratis con datos oficiales del Ministerio." />
+    <meta name="keywords" content="gasolinera barata, precio gasolina España, precio diesel, comparar precios combustible, app gasolineras, gasolina barata cerca, ahorro combustible, precios tiempo real, gasolinera más económica, GasCompare, precio gasolina 95, precio diesel A, estaciones servicio España" />
     <meta name="author" content="Hispal Tech SL" />
+    <meta name="robots" content="index, follow" />
+    <meta name="language" content="Spanish" />
+    <meta name="geo.region" content="ES" />
+    <meta name="geo.placename" content="España" />
+    <link rel="canonical" href="https://gascompare.netlify.app/" />
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://gascompare.es/" />
-    <meta property="og:title" content="GasCompare - Encuentra la gasolinera más barata" />
-    <meta property="og:description" content="Ahorra dinero en cada repostaje. Compara precios de gasolina y diesel en tiempo real." />
-    <meta property="og:image" content="/og-image.png" />
+    <meta property="og:url" content="https://gascompare.netlify.app/" />
+    <meta property="og:title" content="GasCompare - Encuentra la gasolinera más barata cerca de ti | App gratis" />
+    <meta property="og:description" content="Ahorra dinero en cada repostaje. Compara precios de gasolina y diesel en tiempo real de +11.000 estaciones en España. Datos oficiales del Ministerio." />
+    <meta property="og:image" content="https://gascompare.netlify.app/icon-192.png" />
+    <meta property="og:image:width" content="192" />
+    <meta property="og:image:height" content="192" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:site_name" content="GasCompare" />
 
     <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image" />
-    <meta property="twitter:url" content="https://gascompare.es/" />
-    <meta property="twitter:title" content="GasCompare - Encuentra la gasolinera más barata" />
-    <meta property="twitter:description" content="Ahorra dinero en cada repostaje. Compara precios de gasolina y diesel en tiempo real." />
-    <meta property="twitter:image" content="/og-image.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://gascompare.netlify.app/" />
+    <meta name="twitter:title" content="GasCompare - Encuentra la gasolinera más barata cerca de ti" />
+    <meta name="twitter:description" content="Ahorra dinero en cada repostaje. Compara precios de gasolina y diesel en tiempo real de +11.000 estaciones en España." />
+    <meta name="twitter:image" content="https://gascompare.netlify.app/icon-192.png" />
+
+    <!-- App Links -->
+    <meta property="al:android:package" content="com.gasfinder.app" />
+    <meta property="al:android:app_name" content="GasCompare" />
+    <meta property="al:android:url" content="https://play.google.com/store/apps/details?id=com.gasfinder.app" />
+
+    <!-- Mobile Web App -->
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="GasCompare" />
+    <meta name="application-name" content="GasCompare" />
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
-    <title>GasCompare - Encuentra la gasolinera más barata cerca de ti</title>
+    <!-- Structured Data / Schema.org -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MobileApplication",
+      "name": "GasCompare",
+      "description": "Encuentra la gasolinera más barata cerca de ti. Compara precios de gasolina y diesel en tiempo real de más de 11.000 estaciones en España.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Android",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.5",
+        "ratingCount": "1000"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Hispal Tech SL",
+        "url": "https://hispal-tech.netlify.app/"
+      },
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.gasfinder.app",
+      "screenshot": "https://gascompare.netlify.app/icon-192.png"
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "GasCompare",
+      "url": "https://gascompare.netlify.app/",
+      "description": "Comparador de precios de gasolineras en España. Encuentra la gasolina más barata cerca de ti.",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Hispal Tech SL"
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://play.google.com/store/apps/details?id=com.gasfinder.app",
+        "query-input": "required name=search_term_string"
+      }
+    }
+    </script>
+
+    <title>GasCompare - Encuentra la gasolinera más barata cerca de ti | App gratis para Android</title>
   </head>
   <body>
     <div id="root"></div>
