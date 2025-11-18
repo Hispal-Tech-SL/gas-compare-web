@@ -13,22 +13,22 @@ const Hero = () => {
 
   return (
     <section className="relative min-h-screen flex items-center bg-gradient-to-br from-primary-500 via-primary-600 to-primary-700 overflow-hidden">
+      {/* App Name & Icon - Top Left Corner */}
+      <div className="absolute top-4 left-4 sm:top-6 sm:left-6 z-20 flex items-center gap-2 sm:gap-3">
+        <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-xl overflow-hidden shadow-lg flex-shrink-0">
+          <img src="/icon-192.png" alt="GasCompare" className="w-full h-full object-cover" />
+        </div>
+        <div>
+          <h2 className="text-base sm:text-lg md:text-xl font-bold text-white leading-tight">GasCompare</h2>
+          <p className="text-xs text-primary-100 leading-tight hidden sm:block">Tu app de confianza</p>
+        </div>
+      </div>
+
       {/* Animated background elements */}
       <div className="absolute inset-0 overflow-hidden">
         <div className="absolute -top-40 -right-40 w-80 h-80 bg-primary-400 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob"></div>
         <div className="absolute -bottom-40 -left-40 w-80 h-80 bg-accent-400 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob animation-delay-2000"></div>
         <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-80 h-80 bg-primary-300 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob animation-delay-4000"></div>
-      </div>
-
-      {/* App Name & Icon - Top Left */}
-      <div className="absolute top-3 left-3 sm:top-4 sm:left-4 md:top-6 md:left-6 z-20 flex items-center gap-2 sm:gap-3">
-        <div className="w-14 h-14 sm:w-16 sm:h-16 md:w-16 md:h-16 rounded-2xl overflow-hidden shadow-2xl flex-shrink-0 bg-gray-900">
-          <img src="/icon-192.png" alt="GasCompare" className="w-full h-full object-cover" />
-        </div>
-        <div>
-          <h2 className="text-2xl sm:text-3xl font-bold text-white leading-tight">GasCompare</h2>
-          <p className="text-xs sm:text-sm text-primary-100 leading-tight">Tu app de confianza</p>
-        </div>
       </div>
 
       <div className="relative z-10 w-full">
