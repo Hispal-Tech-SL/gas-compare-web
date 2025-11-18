@@ -13,14 +13,14 @@ const Hero = () => {
 
   return (
     <section className="relative min-h-screen flex items-center bg-gradient-to-br from-primary-500 via-primary-600 to-primary-700 overflow-hidden">
-      {/* App Name & Icon - Top Left Corner */}
-      <div className="absolute top-4 left-4 sm:top-6 sm:left-6 z-20 flex items-center gap-2 sm:gap-3">
+      {/* App Name & Icon - Top Right Corner */}
+      <div className="absolute top-4 right-4 sm:top-6 sm:right-6 z-20 flex items-center gap-2 sm:gap-3">
         <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-xl overflow-hidden shadow-lg flex-shrink-0">
           <img src="/icon-192.png" alt="GasCompare" className="w-full h-full object-cover" />
         </div>
         <div>
           <h2 className="text-base sm:text-lg md:text-xl font-bold text-white leading-tight">GasCompare</h2>
-          <p className="text-xs text-primary-100 leading-tight hidden sm:block">Tu app de confianza</p>
+          <p className="text-xs text-primary-100 leading-tight hidden sm:block">Encuentra gasolineras baratas</p>
         </div>
       </div>
 
