@@ -25,7 +25,16 @@ const Footer = () => {
         <div className="pt-6 sm:pt-8 border-t border-gray-800">
           <div className="flex flex-col md:flex-row justify-between items-center gap-3 sm:gap-4">
             <p className="text-xs sm:text-sm text-gray-400 text-center md:text-left">
-              © {currentYear} Hispal Tech SL. Todos los derechos reservados.
+              © {currentYear}{' '}
+              <a
+                href="https://hispal-tech.netlify.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-white transition-colors"
+              >
+                Hispal Tech SL
+              </a>
+              . Todos los derechos reservados.
             </p>
             <a
               href="https://play.google.com/store/apps/details?id=com.gasfinder.app"
