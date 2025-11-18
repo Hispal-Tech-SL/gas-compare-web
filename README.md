@@ -189,6 +189,7 @@ Este proyecto está bajo la Licencia MIT. Ver archivo `LICENSE` para más detall
 
   **⭐ Si te gusta el proyecto, dale una estrella en GitHub ⭐**
 
+
   Hecho con ❤️ por Hispal Tech SL
 
 </div>
