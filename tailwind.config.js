@@ -8,16 +8,16 @@ export default {
     extend: {
       colors: {
         primary: {
-          50: '#e6fdf5',
-          100: '#c2f9e4',
-          200: '#9ef5d3',
-          300: '#7af1c2',
-          400: '#56edb1',
-          500: '#3DDC84',  // Color principal del icono
-          600: '#32b86d',
-          700: '#279456',
-          800: '#1c703f',
-          900: '#114c28',
+          50: '#e6f2ff',
+          100: '#b3d9ff',
+          200: '#80bfff',
+          300: '#4da6ff',
+          400: '#1a8cff',
+          500: '#0073e6',  // Azul principal
+          600: '#005bb3',
+          700: '#004080',
+          800: '#00264d',
+          900: '#001a33',
         },
         accent: {
           50: '#fff5e6',

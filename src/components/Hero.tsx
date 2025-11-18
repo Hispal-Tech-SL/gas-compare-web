@@ -20,6 +20,17 @@ const Hero = () => {
         <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-80 h-80 bg-primary-300 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob animation-delay-4000"></div>
       </div>
 
+      {/* App Name & Icon - Top Left */}
+      <div className="absolute top-3 left-3 sm:top-4 sm:left-4 md:top-6 md:left-6 z-20 flex items-center gap-2 sm:gap-3">
+        <div className="w-14 h-14 sm:w-16 sm:h-16 md:w-16 md:h-16 rounded-2xl overflow-hidden shadow-2xl flex-shrink-0 bg-gray-900">
+          <img src="/icon-192.png" alt="GasCompare" className="w-full h-full object-cover" />
+        </div>
+        <div>
+          <h2 className="text-2xl sm:text-3xl font-bold text-white leading-tight">GasCompare</h2>
+          <p className="text-xs sm:text-sm text-primary-100 leading-tight">Tu app de confianza</p>
+        </div>
+      </div>
+
       <div className="relative z-10 w-full">
         <div className="container mx-auto px-4 sm:px-6 py-20 md:py-24 lg:py-0">
           <div className={`transition-all duration-1000 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}>
