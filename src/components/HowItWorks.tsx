@@ -44,40 +44,40 @@ const steps = [
 
 const HowItWorks = () => {
   return (
-    <section className="py-20 bg-white">
-      <div className="container mx-auto px-6">
-        <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+    <section className="py-12 sm:py-16 md:py-20 bg-white">
+      <div className="container mx-auto px-4 sm:px-6">
+        <div className="text-center mb-10 sm:mb-12 md:mb-16">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-gray-900 mb-3 sm:mb-4">
             Tan fácil como <span className="text-primary-600">1, 2, 3</span>
           </h2>
-          <p className="text-xl text-gray-600 max-w-2xl mx-auto">
+          <p className="text-base sm:text-lg md:text-xl text-gray-600 max-w-2xl mx-auto">
             Empieza a ahorrar en minutos. Nuestro proceso es simple e intuitivo.
           </p>
         </div>
 
         <div className="max-w-5xl mx-auto">
-          <div className="grid md:grid-cols-2 gap-8 lg:gap-12">
+          <div className="grid md:grid-cols-2 gap-6 sm:gap-8 lg:gap-12">
             {steps.map((step, index) => (
               <div
                 key={index}
-                className="relative flex gap-6 group"
+                className="relative flex gap-4 sm:gap-6 group"
               >
                 {/* Number Circle */}
                 <div className="flex-shrink-0">
-                  <div className="w-16 h-16 rounded-full bg-gradient-to-br from-primary-500 to-primary-700 text-white flex items-center justify-center text-2xl font-bold shadow-lg group-hover:scale-110 transition-transform duration-300">
+                  <div className="w-12 h-12 sm:w-14 sm:h-14 md:w-16 md:h-16 rounded-full bg-gradient-to-br from-primary-500 to-primary-700 text-white flex items-center justify-center text-xl sm:text-2xl font-bold shadow-lg group-hover:scale-110 transition-transform duration-300">
                     {step.number}
                   </div>
                 </div>
 
                 {/* Content */}
-                <div className="flex-1 pt-2">
-                  <div className="flex items-center gap-3 mb-3">
-                    <div className="text-primary-600">
+                <div className="flex-1 pt-1 sm:pt-2">
+                  <div className="flex items-center gap-2 sm:gap-3 mb-2 sm:mb-3">
+                    <div className="text-primary-600 [&>svg]:w-6 [&>svg]:h-6 sm:[&>svg]:w-7 sm:[&>svg]:h-7 md:[&>svg]:w-8 md:[&>svg]:h-8">
                       {step.icon}
                     </div>
-                    <h3 className="text-2xl font-bold text-gray-900">{step.title}</h3>
+                    <h3 className="text-lg sm:text-xl md:text-2xl font-bold text-gray-900">{step.title}</h3>
                   </div>
-                  <p className="text-gray-600 leading-relaxed">{step.description}</p>
+                  <p className="text-sm sm:text-base text-gray-600 leading-relaxed">{step.description}</p>
                 </div>
 
                 {/* Connector line (desktop only) */}
@@ -90,19 +90,19 @@ const HowItWorks = () => {
         </div>
 
         {/* Benefits banner */}
-        <div className="mt-20 bg-gradient-to-r from-primary-50 to-accent-50 rounded-3xl p-8 md:p-12">
-          <div className="grid md:grid-cols-3 gap-8 text-center">
+        <div className="mt-12 sm:mt-16 md:mt-20 bg-gradient-to-r from-primary-50 to-accent-50 rounded-2xl sm:rounded-3xl p-6 sm:p-8 md:p-12">
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 sm:gap-8 text-center">
             <div>
-              <div className="text-4xl font-bold text-primary-600 mb-2">100%</div>
-              <div className="text-gray-700 font-medium">Gratis</div>
+              <div className="text-3xl sm:text-4xl font-bold text-primary-600 mb-1 sm:mb-2">100%</div>
+              <div className="text-sm sm:text-base text-gray-700 font-medium">Gratis</div>
             </div>
             <div>
-              <div className="text-4xl font-bold text-primary-600 mb-2">+11.000</div>
-              <div className="text-gray-700 font-medium">Estaciones en toda España</div>
+              <div className="text-3xl sm:text-4xl font-bold text-primary-600 mb-1 sm:mb-2">+11.000</div>
+              <div className="text-sm sm:text-base text-gray-700 font-medium">Estaciones en toda España</div>
             </div>
             <div>
-              <div className="text-4xl font-bold text-primary-600 mb-2">Tiempo Real</div>
-              <div className="text-gray-700 font-medium">Datos actualizados al instante</div>
+              <div className="text-3xl sm:text-4xl font-bold text-primary-600 mb-1 sm:mb-2">Tiempo Real</div>
+              <div className="text-sm sm:text-base text-gray-700 font-medium">Datos actualizados al instante</div>
             </div>
           </div>
         </div>

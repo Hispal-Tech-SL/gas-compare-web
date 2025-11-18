@@ -21,14 +21,14 @@ const Hero = () => {
       </div>
 
       <div className="relative z-10 w-full">
-        <div className="container mx-auto px-6 pt-32 pb-20 md:py-0">
+        <div className="container mx-auto px-4 sm:px-6 py-20 md:py-24 lg:py-0">
           <div className={`transition-all duration-1000 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}>
-            <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+            <div className="grid lg:grid-cols-2 gap-8 lg:gap-16 items-center">
               {/* Left side - Text content */}
-              <div className="text-center lg:text-left space-y-8">
+              <div className="text-center lg:text-left space-y-6 md:space-y-8">
                 {/* Heading */}
                 <div>
-                  <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white leading-tight">
+                  <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-white leading-tight">
                     Encuentra la gasolinera
                     <br />
                     <span className="text-accent-200">más barata</span>
@@ -38,22 +38,22 @@ const Hero = () => {
                 </div>
 
                 {/* Description */}
-                <p className="text-xl md:text-2xl text-primary-50 max-w-2xl mx-auto lg:mx-0 font-light leading-relaxed">
+                <p className="text-lg sm:text-xl md:text-2xl text-primary-50 max-w-2xl mx-auto lg:mx-0 font-light leading-relaxed">
                   Ahorra dinero en cada repostaje. Compara precios de gasolina y diesel en tiempo real
                   de más de 11.000 estaciones en toda España.
                 </p>
 
                 {/* CTA Buttons */}
-                <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center lg:justify-start">
                   <button
                     onClick={scrollToDownload}
-                    className="group relative px-8 py-4 bg-white text-primary-600 rounded-full font-semibold text-lg shadow-2xl hover:shadow-3xl transform hover:-translate-y-1 transition-all duration-300 flex items-center justify-center gap-3"
+                    className="group relative px-6 py-3 sm:px-8 sm:py-4 bg-white text-primary-600 rounded-full font-semibold text-base sm:text-lg shadow-2xl hover:shadow-3xl transform hover:-translate-y-1 transition-all duration-300 flex items-center justify-center gap-2 sm:gap-3"
                   >
-                    <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                    <svg className="w-5 h-5 sm:w-6 sm:h-6" fill="currentColor" viewBox="0 0 24 24">
                       <path d="M17.6,9.48l1.84-3.18c0.16-0.31,0.04-0.69-0.26-0.85c-0.29-0.15-0.65-0.06-0.83,0.22l-1.88,3.24 c-2.86-1.21-6.08-1.21-8.94,0L5.65,5.67c-0.19-0.29-0.58-0.38-0.87-0.2C4.5,5.65,4.41,6.01,4.56,6.3L6.4,9.48 C3.3,11.25,1.28,14.44,1,18h22C22.72,14.44,20.7,11.25,17.6,9.48z M7,15.25c-0.69,0-1.25-0.56-1.25-1.25 c0-0.69,0.56-1.25,1.25-1.25S8.25,13.31,8.25,14C8.25,14.69,7.69,15.25,7,15.25z M17,15.25c-0.69,0-1.25-0.56-1.25-1.25 c0-0.69,0.56-1.25,1.25-1.25s1.25,0.56,1.25,1.25C18.25,14.69,17.69,15.25,17,15.25z"/>
                     </svg>
                     Descargar para Android
-                    <svg className="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <svg className="w-4 h-4 sm:w-5 sm:h-5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                     </svg>
                   </button>
@@ -62,29 +62,29 @@ const Hero = () => {
                     href="https://play.google.com/store/apps/details?id=com.gasfinder.app"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="px-8 py-4 bg-transparent border-2 border-white text-white rounded-full font-semibold text-lg hover:bg-white hover:text-primary-600 transition-all duration-300 text-center"
+                    className="px-6 py-3 sm:px-8 sm:py-4 bg-transparent border-2 border-white text-white rounded-full font-semibold text-base sm:text-lg hover:bg-white hover:text-primary-600 transition-all duration-300 text-center"
                   >
                     Ver en Google Play
                   </a>
                 </div>
 
                 {/* Stats */}
-                <div className="grid grid-cols-2 md:grid-cols-4 gap-6 lg:gap-8 pt-8">
+                <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6 lg:gap-8 pt-6 sm:pt-8">
                   <div className="text-center lg:text-left">
-                    <div className="text-4xl md:text-5xl font-bold text-white mb-2">+11K</div>
-                    <div className="text-primary-100 text-sm md:text-base">Estaciones</div>
+                    <div className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-1 sm:mb-2">+11K</div>
+                    <div className="text-primary-100 text-xs sm:text-sm md:text-base">Estaciones</div>
                   </div>
                   <div className="text-center lg:text-left">
-                    <div className="text-4xl md:text-5xl font-bold text-white mb-2">100%</div>
-                    <div className="text-primary-100 text-sm md:text-base">Gratis</div>
+                    <div className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-1 sm:mb-2">100%</div>
+                    <div className="text-primary-100 text-xs sm:text-sm md:text-base">Gratis</div>
                   </div>
                   <div className="text-center lg:text-left">
-                    <div className="text-4xl md:text-5xl font-bold text-white mb-2">Real</div>
-                    <div className="text-primary-100 text-sm md:text-base">Tiempo Real</div>
+                    <div className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-1 sm:mb-2">Real</div>
+                    <div className="text-primary-100 text-xs sm:text-sm md:text-base">Tiempo Real</div>
                   </div>
                   <div className="text-center lg:text-left">
-                    <div className="text-4xl md:text-5xl font-bold text-white mb-2">España</div>
-                    <div className="text-primary-100 text-sm md:text-base">Cobertura Total</div>
+                    <div className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-1 sm:mb-2">España</div>
+                    <div className="text-primary-100 text-xs sm:text-sm md:text-base">Cobertura Total</div>
                   </div>
                 </div>
               </div>
