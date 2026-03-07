@@ -1,0 +1,8 @@
+﻿6e01901 feat: Move logo to top-right and update tagline
+355fe12 feat: Adjust logo position to top-left corner
+e6c8a48 feat: Change color scheme to blue and add app branding to Hero
+4d5c055 feat: Optimize all sections for mobile responsiveness
+ed97a99 refactor: Improve landing page UX and spacing
+8eec78d feat: Rebrand with official app colors and full icon display
+98f50d3 feat: Use real GasCompare app icons from Play Store
+70b1d16 feat: Initial landing page for GasCompare app

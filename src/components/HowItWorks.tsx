@@ -80,10 +80,7 @@ const HowItWorks = () => {
                   <p className="text-sm sm:text-base text-gray-600 leading-relaxed">{step.description}</p>
                 </div>
 
-                {/* Connector line (desktop only) */}
-                {index < steps.length - 1 && index % 2 === 1 && (
-                  <div className="hidden lg:block absolute top-20 left-8 w-0.5 h-full bg-gradient-to-b from-primary-300 to-transparent"></div>
-                )}
+
               </div>
             ))}
           </div>
@@ -93,15 +90,15 @@ const HowItWorks = () => {
         <div className="mt-12 sm:mt-16 md:mt-20 bg-gradient-to-r from-primary-50 to-accent-50 rounded-2xl sm:rounded-3xl p-6 sm:p-8 md:p-12">
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 sm:gap-8 text-center">
             <div>
-              <div className="text-3xl sm:text-4xl font-bold text-primary-600 mb-1 sm:mb-2">100%</div>
-              <div className="text-sm sm:text-base text-gray-700 font-medium">Gratis</div>
+              <div className="text-3xl sm:text-4xl font-bold text-primary-600 mb-1 sm:mb-2">Gratis</div>
+              <div className="text-sm sm:text-base text-gray-700 font-medium">De por vida</div>
             </div>
             <div>
               <div className="text-3xl sm:text-4xl font-bold text-primary-600 mb-1 sm:mb-2">+11.000</div>
               <div className="text-sm sm:text-base text-gray-700 font-medium">Estaciones en toda España</div>
             </div>
             <div>
-              <div className="text-3xl sm:text-4xl font-bold text-primary-600 mb-1 sm:mb-2">Tiempo Real</div>
+              <div className="text-3xl sm:text-4xl font-bold text-primary-600 mb-1 sm:mb-2">En Tiempo Real</div>
               <div className="text-sm sm:text-base text-gray-700 font-medium">Datos actualizados al instante</div>
             </div>
           </div>

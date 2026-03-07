@@ -12,23 +12,23 @@ const Hero = () => {
   }
 
   return (
-    <section className="relative min-h-screen flex items-center bg-gradient-to-br from-primary-500 via-primary-600 to-primary-700 overflow-hidden">
+    <section className="relative min-h-screen flex items-center bg-black overflow-hidden">
       {/* App Name & Icon - Top Right Corner */}
       <div className="absolute top-4 right-4 sm:top-6 sm:right-6 z-20 flex items-center gap-2 sm:gap-3">
-        <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-xl overflow-hidden shadow-lg flex-shrink-0">
-          <img src="/icon-192.png" alt="GasCompare" className="w-full h-full object-cover" />
+        <div className="w-12 h-12 sm:w-16 sm:h-16 rounded-xl sm:rounded-2xl overflow-hidden flex-shrink-0 relative mix-blend-screen">
+          <img src="/icon-192.png" alt="GasCompare" className="absolute w-[140%] max-w-none left-1/2 -translate-x-1/2 top-[-5%]" />
         </div>
         <div>
           <h2 className="text-base sm:text-lg md:text-xl font-bold text-white leading-tight">GasCompare</h2>
-          <p className="text-xs text-primary-100 leading-tight hidden sm:block">Encuentra gasolineras baratas</p>
+          <p className="text-xs text-zinc-400 leading-tight hidden sm:block">Encuentra gasolineras baratas</p>
         </div>
       </div>
 
       {/* Animated background elements */}
       <div className="absolute inset-0 overflow-hidden">
-        <div className="absolute -top-40 -right-40 w-80 h-80 bg-primary-400 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob"></div>
-        <div className="absolute -bottom-40 -left-40 w-80 h-80 bg-accent-400 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob animation-delay-2000"></div>
-        <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-80 h-80 bg-primary-300 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob animation-delay-4000"></div>
+        <div className="absolute -top-40 -right-40 w-96 h-96 bg-primary-900/30 rounded-full filter blur-3xl opacity-60 animate-blob"></div>
+        <div className="absolute -bottom-40 -left-40 w-96 h-96 bg-accent-900/20 rounded-full filter blur-3xl opacity-60 animate-blob animation-delay-2000"></div>
+        <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-primary-800/20 rounded-full filter blur-3xl opacity-50 animate-blob animation-delay-4000"></div>
       </div>
 
       <div className="relative z-10 w-full">
@@ -42,7 +42,7 @@ const Hero = () => {
                   <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-white leading-tight">
                     Encuentra la gasolinera
                     <br />
-                    <span className="text-accent-200">más barata</span>
+                    <span className="text-[#FFB038]">más barata</span>
                     <br />
                     cerca de ti
                   </h1>
@@ -58,7 +58,7 @@ const Hero = () => {
                 <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center lg:justify-start">
                   <button
                     onClick={scrollToDownload}
-                    className="group relative px-6 py-3 sm:px-8 sm:py-4 bg-white text-primary-600 rounded-full font-semibold text-base sm:text-lg shadow-2xl hover:shadow-3xl transform hover:-translate-y-1 transition-all duration-300 flex items-center justify-center gap-2 sm:gap-3"
+                    className="group relative px-6 py-3 sm:px-8 sm:py-4 bg-[#FFB038] text-black rounded-full font-bold text-base sm:text-lg shadow-lg hover:shadow-[#FFB038]/50 hover:bg-[#ffba52] transform hover:-translate-y-1 transition-all duration-300 flex items-center justify-center gap-2 sm:gap-3"
                   >
                     <svg className="w-5 h-5 sm:w-6 sm:h-6" fill="currentColor" viewBox="0 0 24 24">
                       <path d="M17.6,9.48l1.84-3.18c0.16-0.31,0.04-0.69-0.26-0.85c-0.29-0.15-0.65-0.06-0.83,0.22l-1.88,3.24 c-2.86-1.21-6.08-1.21-8.94,0L5.65,5.67c-0.19-0.29-0.58-0.38-0.87-0.2C4.5,5.65,4.41,6.01,4.56,6.3L6.4,9.48 C3.3,11.25,1.28,14.44,1,18h22C22.72,14.44,20.7,11.25,17.6,9.48z M7,15.25c-0.69,0-1.25-0.56-1.25-1.25 c0-0.69,0.56-1.25,1.25-1.25S8.25,13.31,8.25,14C8.25,14.69,7.69,15.25,7,15.25z M17,15.25c-0.69,0-1.25-0.56-1.25-1.25 c0-0.69,0.56-1.25,1.25-1.25s1.25,0.56,1.25,1.25C18.25,14.69,17.69,15.25,17,15.25z"/>
@@ -73,25 +73,21 @@ const Hero = () => {
                     href="https://play.google.com/store/apps/details?id=com.gasfinder.app"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="px-6 py-3 sm:px-8 sm:py-4 bg-transparent border-2 border-white text-white rounded-full font-semibold text-base sm:text-lg hover:bg-white hover:text-primary-600 transition-all duration-300 text-center"
+                    className="px-6 py-3 sm:px-8 sm:py-4 bg-transparent border-2 border-zinc-700 text-zinc-300 rounded-full font-semibold text-base sm:text-lg hover:border-white hover:text-white transition-all duration-300 text-center"
                   >
                     Ver en Google Play
                   </a>
                 </div>
 
                 {/* Stats */}
-                <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6 lg:gap-8 pt-6 sm:pt-8">
+                <div className="grid grid-cols-3 gap-4 sm:gap-6 lg:gap-8 pt-6 sm:pt-8">
                   <div className="text-center lg:text-left">
                     <div className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-1 sm:mb-2">+11K</div>
                     <div className="text-primary-100 text-xs sm:text-sm md:text-base">Estaciones</div>
                   </div>
                   <div className="text-center lg:text-left">
-                    <div className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-1 sm:mb-2">100%</div>
-                    <div className="text-primary-100 text-xs sm:text-sm md:text-base">Gratis</div>
-                  </div>
-                  <div className="text-center lg:text-left">
-                    <div className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-1 sm:mb-2">Real</div>
-                    <div className="text-primary-100 text-xs sm:text-sm md:text-base">Tiempo Real</div>
+                    <div className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-1 sm:mb-2">Gratis</div>
+                    <div className="text-primary-100 text-xs sm:text-sm md:text-base">De por vida</div>
                   </div>
                   <div className="text-center lg:text-left">
                     <div className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-1 sm:mb-2">España</div>
@@ -107,8 +103,9 @@ const Hero = () => {
                     {/* Gas pump */}
                     <g>
                       {/* Pump body */}
-                      <rect x="120" y="150" width="160" height="200" rx="10" fill="#ffffff" opacity="0.95"/>
-                      <rect x="130" y="160" width="140" height="80" rx="8" fill="#3DDC84"/>
+                      <rect x="120" y="150" width="160" height="200" rx="10" fill="#1f2937" opacity="0.95"/>
+                      <rect x="130" y="160" width="140" height="80" rx="8" fill="#111827"/>
+                      <rect x="135" y="165" width="130" height="70" rx="4" fill="#3DDC84"/>
 
                       {/* Price display */}
                       <text x="200" y="200" textAnchor="middle" fontSize="28" fontWeight="bold" fill="#ffffff">
@@ -121,36 +118,36 @@ const Hero = () => {
                       {/* Buttons */}
                       <rect x="140" y="260" width="50" height="30" rx="5" fill="#FFB038"/>
                       <rect x="205" y="260" width="50" height="30" rx="5" fill="#FFB038"/>
-                      <rect x="140" y="305" width="50" height="30" rx="5" fill="#e0e0e0"/>
-                      <rect x="205" y="305" width="50" height="30" rx="5" fill="#e0e0e0"/>
+                      <rect x="140" y="305" width="50" height="30" rx="5" fill="#374151"/>
+                      <rect x="205" y="305" width="50" height="30" rx="5" fill="#374151"/>
 
                       {/* Nozzle holder */}
-                      <rect x="290" y="180" width="40" height="60" rx="8" fill="#ffffff" opacity="0.9"/>
+                      <rect x="290" y="180" width="40" height="60" rx="8" fill="#1f2937" opacity="0.9"/>
                       <circle cx="310" cy="210" r="15" fill="#3DDC84"/>
 
                       {/* Hose */}
-                      <path d="M 310 225 Q 340 240, 340 270" stroke="#333333" strokeWidth="8" fill="none" strokeLinecap="round"/>
+                      <path d="M 310 225 Q 340 240, 340 270" stroke="#374151" strokeWidth="8" fill="none" strokeLinecap="round"/>
 
                       {/* Nozzle */}
-                      <rect x="330" y="270" width="25" height="40" rx="5" fill="#333333"/>
+                      <rect x="330" y="270" width="25" height="40" rx="5" fill="#111827"/>
                       <rect x="325" y="285" width="10" height="15" fill="#FFB038"/>
                     </g>
 
                     {/* Location pin with gas icon */}
                     <g transform="translate(70, 80)">
                       <path d="M 30 0 C 13.5 0 0 13.5 0 30 C 0 52.5 30 80 30 80 S 60 52.5 60 30 C 60 13.5 46.5 0 30 0 Z" fill="#FFB038"/>
-                      <circle cx="30" cy="30" r="20" fill="#ffffff"/>
+                      <circle cx="30" cy="30" r="20" fill="#1f2937"/>
                       <path d="M 30 20 L 25 30 L 30 28 L 35 30 Z" fill="#FFB038"/>
                     </g>
 
                     {/* Floating price tags */}
                     <g opacity="0.9">
-                      <rect x="50" y="200" width="60" height="35" rx="8" fill="#ffffff"/>
+                      <rect x="50" y="200" width="60" height="35" rx="8" fill="#1f2937"/>
                       <text x="80" y="220" textAnchor="middle" fontSize="16" fontWeight="bold" fill="#3DDC84">1.42€</text>
                     </g>
 
                     <g opacity="0.9">
-                      <rect x="290" y="100" width="60" height="35" rx="8" fill="#ffffff"/>
+                      <rect x="290" y="100" width="60" height="35" rx="8" fill="#1f2937"/>
                       <text x="320" y="120" textAnchor="middle" fontSize="16" fontWeight="bold" fill="#3DDC84">1.39€</text>
                     </g>
                   </svg>
