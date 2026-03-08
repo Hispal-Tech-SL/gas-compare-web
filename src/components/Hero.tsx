@@ -33,8 +33,8 @@ const Hero = () => {
         <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-primary-800/20 rounded-full filter blur-3xl opacity-50 animate-blob animation-delay-4000"></div>
       </div>
 
-      <div className="relative z-10 w-full flex-1 flex items-center">
-        <div className="container mx-auto px-4 sm:px-6 pt-2 pb-12 sm:py-12 lg:py-0">
+      <div className="relative z-10 w-full flex-1 flex items-start sm:items-center">
+        <div className="container mx-auto px-4 sm:px-6 pt-4 pb-12 sm:py-12 lg:py-0">
           <div className={`transition-all duration-1000 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}>
             <div className="grid lg:grid-cols-2 gap-8 lg:gap-16 items-center">
               {/* Left side - Text content */}
