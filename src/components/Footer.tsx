@@ -27,7 +27,7 @@ const Footer = () => {
             <p className="text-xs sm:text-sm text-zinc-500 text-center md:text-left">
               © {currentYear}{' '}
               <a
-                href="https://hispal-tech.netlify.app/"
+                href="https://hispaltech.com/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:text-[#FFB038] transition-colors"

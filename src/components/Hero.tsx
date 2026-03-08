@@ -12,15 +12,17 @@ const Hero = () => {
   }
 
   return (
-    <section className="relative min-h-screen flex items-center bg-black overflow-hidden">
-      {/* App Name & Icon - Top Right Corner */}
-      <div className="absolute top-4 right-4 sm:top-6 sm:right-6 z-20 flex items-center gap-2 sm:gap-3">
-        <div className="w-12 h-12 sm:w-16 sm:h-16 rounded-xl sm:rounded-2xl overflow-hidden flex-shrink-0 relative mix-blend-screen">
-          <img src="/icon-192.png" alt="GasCompare" className="absolute w-[140%] max-w-none left-1/2 -translate-x-1/2 top-[-5%]" />
-        </div>
-        <div>
-          <h2 className="text-base sm:text-lg md:text-xl font-bold text-white leading-tight">GasCompare</h2>
-          <p className="text-xs text-zinc-400 leading-tight hidden sm:block">Encuentra gasolineras baratas</p>
+    <section className="relative min-h-screen flex flex-col bg-black overflow-hidden">
+      {/* App Name & Icon */}
+      <div className="relative w-full z-20 flex justify-center sm:justify-end p-4 pb-2 sm:p-8 shrink-0">
+        <div className="flex items-center gap-3 sm:gap-4">
+          <div className="w-20 h-20 sm:w-20 sm:h-20 md:w-24 md:h-24 rounded-2xl overflow-hidden flex-shrink-0 relative mix-blend-screen">
+            <img src="/icon-192.png" alt="GasCompare" className="absolute w-[140%] max-w-none left-1/2 -translate-x-1/2 top-[-5%]" />
+          </div>
+          <div>
+            <h2 className="text-4xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-white leading-tight drop-shadow-lg">GasCompare</h2>
+            <p className="text-sm sm:text-base md:text-lg text-zinc-400 leading-tight hidden sm:block">Encuentra gasolineras baratas</p>
+          </div>
         </div>
       </div>
 
@@ -31,8 +33,8 @@ const Hero = () => {
         <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-primary-800/20 rounded-full filter blur-3xl opacity-50 animate-blob animation-delay-4000"></div>
       </div>
 
-      <div className="relative z-10 w-full">
-        <div className="container mx-auto px-4 sm:px-6 py-20 md:py-24 lg:py-0">
+      <div className="relative z-10 w-full flex-1 flex items-center">
+        <div className="container mx-auto px-4 sm:px-6 pt-2 pb-12 sm:py-12 lg:py-0">
           <div className={`transition-all duration-1000 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}>
             <div className="grid lg:grid-cols-2 gap-8 lg:gap-16 items-center">
               {/* Left side - Text content */}
@@ -68,15 +70,6 @@ const Hero = () => {
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                     </svg>
                   </button>
-
-                  <a
-                    href="https://play.google.com/store/apps/details?id=com.gasfinder.app"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="px-6 py-3 sm:px-8 sm:py-4 bg-transparent border-2 border-zinc-700 text-zinc-300 rounded-full font-semibold text-base sm:text-lg hover:border-white hover:text-white transition-all duration-300 text-center"
-                  >
-                    Ver en Google Play
-                  </a>
                 </div>
 
                 {/* Stats */}
