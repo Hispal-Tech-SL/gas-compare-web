@@ -48,7 +48,7 @@ const HowItWorks = () => {
       <div className="container mx-auto px-4 sm:px-6">
         <div className="text-center mb-10 sm:mb-12 md:mb-16">
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-gray-900 mb-3 sm:mb-4">
-            Tan fácil como <span className="text-primary-600">1, 2, 3</span>
+            Ahorra en <span className="text-accent-500">4 sencillos pasos</span>
           </h2>
           <p className="text-base sm:text-lg md:text-xl text-gray-600 max-w-2xl mx-auto">
             Empieza a ahorrar en minutos. Nuestro proceso es simple e intuitivo.
@@ -64,7 +64,7 @@ const HowItWorks = () => {
               >
                 {/* Number Circle */}
                 <div className="flex-shrink-0">
-                  <div className="w-12 h-12 sm:w-14 sm:h-14 md:w-16 md:h-16 rounded-full bg-gradient-to-br from-primary-500 to-primary-700 text-white flex items-center justify-center text-xl sm:text-2xl font-bold shadow-lg group-hover:scale-110 transition-transform duration-300">
+                  <div className="w-12 h-12 sm:w-14 sm:h-14 md:w-16 md:h-16 rounded-full bg-gradient-to-br from-accent-400 to-accent-600 text-white flex items-center justify-center text-xl sm:text-2xl font-bold shadow-lg group-hover:scale-110 transition-transform duration-300">
                     {step.number}
                   </div>
                 </div>
@@ -72,7 +72,7 @@ const HowItWorks = () => {
                 {/* Content */}
                 <div className="flex-1 pt-1 sm:pt-2">
                   <div className="flex items-center gap-2 sm:gap-3 mb-2 sm:mb-3">
-                    <div className="text-primary-600 [&>svg]:w-6 [&>svg]:h-6 sm:[&>svg]:w-7 sm:[&>svg]:h-7 md:[&>svg]:w-8 md:[&>svg]:h-8">
+                    <div className="text-accent-500 [&>svg]:w-6 [&>svg]:h-6 sm:[&>svg]:w-7 sm:[&>svg]:h-7 md:[&>svg]:w-8 md:[&>svg]:h-8">
                       {step.icon}
                     </div>
                     <h3 className="text-lg sm:text-xl md:text-2xl font-bold text-gray-900">{step.title}</h3>
@@ -87,18 +87,18 @@ const HowItWorks = () => {
         </div>
 
         {/* Benefits banner */}
-        <div className="mt-12 sm:mt-16 md:mt-20 bg-gradient-to-r from-primary-50 to-accent-50 rounded-2xl sm:rounded-3xl p-6 sm:p-8 md:p-12">
+        <div className="mt-12 sm:mt-16 md:mt-20 bg-zinc-50 border border-zinc-100 rounded-2xl sm:rounded-3xl p-6 sm:p-8 md:p-12">
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 sm:gap-8 text-center">
             <div>
-              <div className="text-3xl sm:text-4xl font-bold text-primary-600 mb-1 sm:mb-2">Gratis</div>
+              <div className="text-3xl sm:text-4xl font-bold text-accent-500 mb-1 sm:mb-2">Gratis</div>
               <div className="text-sm sm:text-base text-gray-700 font-medium">De por vida</div>
             </div>
             <div>
-              <div className="text-3xl sm:text-4xl font-bold text-primary-600 mb-1 sm:mb-2">+11.000</div>
+              <div className="text-3xl sm:text-4xl font-bold text-accent-500 mb-1 sm:mb-2">+11.000</div>
               <div className="text-sm sm:text-base text-gray-700 font-medium">Estaciones en toda España</div>
             </div>
             <div>
-              <div className="text-3xl sm:text-4xl font-bold text-primary-600 mb-1 sm:mb-2">En Tiempo Real</div>
+              <div className="text-3xl sm:text-4xl font-bold text-accent-500 mb-1 sm:mb-2">En Tiempo Real</div>
               <div className="text-sm sm:text-base text-gray-700 font-medium">Datos actualizados al instante</div>
             </div>
           </div>

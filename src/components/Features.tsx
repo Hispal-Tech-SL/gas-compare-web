@@ -90,7 +90,7 @@ const Features = () => {
       <div className="container mx-auto px-4 sm:px-6">
         <div className="text-center mb-10 sm:mb-12 md:mb-16">
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-gray-900 mb-3 sm:mb-4">
-            Todo lo que necesitas para <span className="text-primary-600">ahorrar</span>
+            Todo lo que necesitas para <span className="text-accent-500">ahorrar</span>
           </h2>
           <p className="text-base sm:text-lg md:text-xl text-gray-600 max-w-3xl mx-auto px-4">
             Una aplicación completa con todas las herramientas que necesitas para encontrar
@@ -108,7 +108,7 @@ const Features = () => {
               }`}
               style={{ transitionDelay: `${index * 100}ms` }}
             >
-              <div className="w-14 h-14 sm:w-16 sm:h-16 bg-primary-100 rounded-xl flex items-center justify-center text-primary-600 mb-4 sm:mb-6">
+              <div className="w-14 h-14 sm:w-16 sm:h-16 bg-accent-50 rounded-xl flex items-center justify-center text-accent-500 mb-4 sm:mb-6">
                 {feature.icon}
               </div>
               <h3 className="text-xl sm:text-2xl font-bold text-gray-900 mb-2 sm:mb-3">{feature.title}</h3>
